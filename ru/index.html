@@ -105,10 +105,12 @@ tr:first-child th { border-top: none; color: #6B7494; font-weight: 700; }
 #bar button:hover, #bar a:hover { background: rgba(255,255,255,.2); }
 #bar button:focus-visible, #bar a:focus-visible { outline: 2px solid #9FB0FF; outline-offset: 2px; }
 #navCount { min-width: 64px; text-align: center; }
+#hint { display: none; position: fixed; left: 16px; right: 16px; bottom: 68px; text-align: center; font: 500 13px/1.35 'Inter', Arial, sans-serif; color: #9AA5D1; z-index: 5; }
+@media (orientation: portrait) and (max-width: 700px) { #hint { display: block; } }
 @media print {
   @page { size: 1920px 1080px; margin: 0; }
   html, body { overflow: visible; height: auto; background: #fff; }
-  #bar { display: none; }
+  #bar, #hint { display: none; }
   #stage { position: static; transform: none !important; width: 1920px; height: auto; }
   #stage section { position: relative; opacity: 1; visibility: visible; page-break-after: always; break-after: page; }
 }
@@ -452,6 +454,7 @@ tr:first-child th { border-top: none; color: #6B7494; font-weight: 700; }
 </section>
 
 </main>
+<p id="hint">Поверните телефон горизонтально — слайды станут крупнее</p>
 <nav id="bar" aria-label="Проверка истории автомобиля: ДТП и пробег">
 <button id="navPrev" type="button" aria-label="Назад" title="Назад">&#8249;</button>
 <span id="navCount" aria-live="polite"></span>
