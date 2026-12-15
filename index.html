@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Avtomobilin tarixçəsinin yoxlanması: qəza və yürüş</title>
+<meta name="description" content="VAM-ın təklifi: avtomobilin tarixçəsinin yoxlanması — qəza və yürüş">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+<style>
+body { font-family: 'Inter', Arial, sans-serif; color: #101A3A; }
+section { padding: 128px 128px 160px; background: #F7F8FC; display: flex; flex-direction: column; gap: 40px; counter-increment: page; }
+section.tint { background: #EEF1FA; }
+section.dark { background: #101A3A; color: #F7F8FC; }
+section.cover { padding: 128px; gap: 36px; }
+
+h1 { font-size: 92px; line-height: 1.06; font-weight: 800; letter-spacing: -2px; }
+h2 { font-size: 56px; line-height: 1.12; font-weight: 800; letter-spacing: -1px; }
+h3 { font-size: 38px; line-height: 1.2; font-weight: 700; }
+p { font-size: 32px; line-height: 1.4; }
+
+.head { display: flex; flex-direction: column; gap: 16px; }
+.eyebrow { font-size: 24px; line-height: 1.4; font-weight: 700; letter-spacing: 3px; color: #4C5FE8; }
+.dark .eyebrow { color: #9FB0FF; }
+.lead { font-size: 38px; line-height: 1.35; color: #BAC3E6; width: 1300px; }
+.spacer { flex: 1; }
+.coverfoot { display: flex; justify-content: space-between; align-items: flex-end; }
+.who { font-size: 34px; font-weight: 700; color: #F7F8FC; }
+.when { font-size: 28px; color: #BAC3E6; }
+
+.cards { display: flex; gap: 32px; }
+.card { flex: 1; background: #FFFFFF; border: 1px solid #DDE2F2; border-radius: 28px; padding: 44px 40px; display: flex; flex-direction: column; gap: 18px; }
+.card .ctext { font-size: 31px; line-height: 1.42; color: #4A5472; }
+.ic { width: 84px; height: 84px; border-radius: 26px; background: #E4E8FD; display: flex; align-items: center; justify-content: center; flex: none; }
+.ico { color: #4C5FE8; width: 44px; height: 44px; }
+.src { font-size: 24px; line-height: 1.4; color: #6B7494; }
+.note { font-size: 32px; line-height: 1.4; color: #4A5472; }
+
+.tile { flex: 1; background: #FFFFFF; border: 1px solid #DDE2F2; border-radius: 28px; padding: 52px 40px; display: flex; flex-direction: column; gap: 18px; }
+.big { font-size: 104px; white-space: nowrap; line-height: 1; font-weight: 800; letter-spacing: -2px; color: #4C5FE8; }
+.mid { font-size: 54px; white-space: nowrap; line-height: 1.1; font-weight: 800; letter-spacing: -1px; color: #4C5FE8; }
+.cap { font-size: 31px; line-height: 1.35; color: #4A5472; }
+
+.two { display: flex; gap: 48px; align-items: flex-start; }
+.col { flex: 1; display: flex; flex-direction: column; gap: 24px; }
+.steps { display: flex; flex-direction: column; gap: 36px; }
+.step { display: flex; gap: 20px; align-items: flex-start; }
+.num { width: 60px; height: 60px; border-radius: 30px; background: #4C5FE8; color: #FFFFFF; font-size: 28px; line-height: 60px; font-weight: 700; text-align: center; flex: none; }
+.steptext { font-size: 36px; line-height: 1.35; flex: 1; }
+.report { width: 720px; background: #FFFFFF; border: 1px solid #DDE2F2; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 18px; box-shadow: 0px 18px 40px rgba(60, 70, 130, 0.14); flex: none; }
+.rlabel { font-size: 24px; line-height: 1.3; font-weight: 700; letter-spacing: 2px; color: #6B7494; }
+.rvalue { font-size: 32px; line-height: 1.35; font-weight: 700; color: #101A3A; }
+.rline { font-size: 31px; line-height: 1.35; color: #101A3A; }
+.rule { border-top: 1px solid #DDE2F2; }
+.alert { background: #FDEBD0; color: #7A4100; font-size: 28px; line-height: 1.3; font-weight: 700; padding: 14px 20px; border-radius: 16px; }
+.tiny { font-size: 24px; line-height: 1.35; color: #6B7494; }
+
+.tablewrap { flex: 1; background: #FFFFFF; border: 1px solid #DDE2F2; border-radius: 28px; padding: 20px 24px; }
+table { font-size: 30px; color: #101A3A; }
+.side { width: 520px; background: #101A3A; color: #F7F8FC; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 16px; flex: none; }
+.side .sidelist { font-size: 31px; line-height: 1.5; color: #D5DBF5; }
+
+.flow { display: flex; gap: 18px; align-items: stretch; }
+.fcard { flex: 1; background: #FFFFFF; border: 1px solid #DDE2F2; border-radius: 28px; padding: 40px 32px; display: flex; flex-direction: column; gap: 20px; }
+.fcard .ftext { font-size: 30px; line-height: 1.4; color: #4A5472; }
+.arr { background: #B9C2EE; width: 52px; height: 26px; flex: none; align-self: center; }
+
+.grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+.item { background: #FFFFFF; border: 1px solid #DDE2F2; border-radius: 28px; padding: 36px; display: flex; gap: 26px; align-items: flex-start; }
+.itext { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.itext .idesc { font-size: 30px; line-height: 1.4; color: #4A5472; }
+
+.blist { font-size: 31px; line-height: 1.4; color: #4A5472; }
+.blist li { margin-top: 12px; }
+
+.dark .fcard { background: #1B2752; border: 1px solid #2C3A70; }
+.dark .fcard .ftext { color: #BAC3E6; }
+.dark .num { background: #9FB0FF; color: #101A3A; }
+.contact { font-size: 32px; line-height: 1.4; color: #F7F8FC; }
+
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1200px; font-size: 24px; line-height: 1.3; color: #6B7494; }
+.pg { position: absolute; right: 128px; bottom: 64px; width: 160px; text-align: right; font-size: 24px; line-height: 1.3; color: #6B7494; }
+.pg::after { content: counter(page); }
+.dark .foot { color: #8E99C7; }
+.dark .pg { color: #8E99C7; }
+
+
+html, body { margin: 0; height: 100%; background: #0A1026; overflow: hidden; }
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding-left: 1.15em; }
+#stage { position: fixed; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: 0 0; }
+#stage section { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidden; opacity: 0; visibility: hidden; transition: opacity .28s ease; }
+#stage section.on { opacity: 1; visibility: visible; }
+aside { display: none; }
+svg.ico { display: block; }
+svg.arr { background: none; }
+.pg::after { content: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: .5em .6em; text-align: left; vertical-align: top; border-top: 1px solid #DDE2F2; }
+tr:first-child th { border-top: none; color: #6B7494; font-weight: 700; }
+#bar { position: fixed; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; align-items: center; gap: 10px; font: 600 14px/1 'Inter', Arial, sans-serif; color: #C9D1F2; z-index: 5; }
+#bar button, #bar a { all: unset; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; min-width: 40px; height: 40px; padding: 0 12px; border-radius: 12px; background: rgba(255,255,255,.10); color: #EEF1FA; box-sizing: border-box; }
+#bar button:hover, #bar a:hover { background: rgba(255,255,255,.2); }
+#bar button:focus-visible, #bar a:focus-visible { outline: 2px solid #9FB0FF; outline-offset: 2px; }
+#count { min-width: 64px; text-align: center; }
+@media print {
+  @page { size: 1920px 1080px; margin: 0; }
+  html, body { overflow: visible; height: auto; background: #fff; }
+  #bar { display: none; }
+  #stage { position: static; transform: none !important; width: 1920px; height: auto; }
+  #stage section { position: relative; opacity: 1; visibility: visible; page-break-after: always; break-after: page; }
+}
+
+</style>
+</head>
+<body>
+<main id="stage">
+<section id="cover" class="dark cover" lang="az">
+<p class="eyebrow">ƏMƏKDAŞLIQ TƏKLİFİ</p>
+<h1>Avtomobilin tarixçəsinin yoxlanması: qəza və yürüş</h1>
+<p class="lead">İşlənmiş avtomobil alan vətəndaşları qoruyacaq məlumatlara API vasitəsilə çıxış</p>
+<div class="spacer"></div>
+<div class="coverfoot">
+<p class="who">VAM · vam.az</p>
+<p class="when">dekabr 2026</p>
+</div>
+<aside>Yalnız oxumaq üçün iki növ məlumata çıxış xahiş edirik: qeydə alınmış qəzalar və odometrin göstəriciləri. Məqsəd — vətəndaşa alışdan əvvəl avtomobili yoxlamaq imkanı vermək.</aside>
+</section>
+
+<section id="problem" lang="az">
+<div class="head">
+<p class="eyebrow">PROBLEM</p>
+<h2>Alıcı sövdələşmədən əvvəl avtomobili yoxlaya bilmir</h2>
+</div>
+<div class="cards">
+<div class="card">
+<div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 2.5 20h19L12 3.5z"/><path d="M12 10v4.6"/><path d="M12 17.4v.2"/></svg></div>
+<h3>Gizlədilən qəzalar</h3>
+<p class="ctext">Ağır qəzadan sonra avtomobil bərpa edilir və «vuruğu olmayan» kimi satılır. Alıcının həqiqəti öyrənmək imkanı yoxdur.</p>
+</div>
+<div class="card">
+<div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.4 2"/></svg></div>
+<h3>Geri çəkilmiş yürüş</h3>
+<p class="ctext">Odometrin göstəricisi bir neçə dəqiqəyə dəyişdirilir. Avtomobilin real köhnəlməsi naməlum qalır.</p>
+</div>
+<div class="card">
+<div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></div>
+<h3>Vahid yoxlama yoxdur</h3>
+<p class="ctext">Azərbaycanda avtomobilin tarixçəsini yoxlayan sistem hələ yoxdur. Yalnız ödənişli xarici bazalar və servisdə baxış qalır.</p>
+</div>
+</div>
+<p class="src">Mənbə: Media.az, 03.04.2026.</p>
+<p class="foot">VAM · Avtomobilin tarixçəsinin yoxlanması</p>
+<p class="pg"></p>
+<aside>Bu gün alıcı satıcının sözünə inanmalı və ya servisdə baxış üçün pul ödəməli olur — baxış isə əvvəlki yürüşü göstərmir.</aside>
+</section>
+
+<section id="scale" class="tint" lang="az">
+<div class="head">
+<p class="eyebrow">MİQYAS</p>
+<h2>Yürüşün geri çəkilməsi kütləvi haldır</h2>
+</div>
+<div class="cards">
+<div class="tile">
+<p class="big">5–12%</p>
+<p class="cap">ölkə daxilində satılan işlənmiş avtomobillərin payı</p>
+</div>
+<div class="tile">
+<p class="big">30–50%</p>
+<p class="cap">sərhədlərarası satışlarda</p>
+</div>
+<div class="tile">
+<p class="big">5,6–9,6</p>
+<p class="cap">milyard avro — bütün Aİ üzrə illik zərər</p>
+</div>
+</div>
+<p class="note">Avropa Parlamenti işlənmiş avtomobil idxal edən ölkələrə dəyən zərəri ayrıca qeyd edir.</p>
+<p class="src">Mənbə: Avropa Parlamentinin 31.05.2018 tarixli qətnaməsi, 2017/2064(INL); Aİ ölkələri üzrə qiymətləndirmələr.</p>
+<p class="foot">VAM · Avtomobilin tarixçəsinin yoxlanması</p>
+<p class="pg"></p>
+<aside>Azərbaycan üzrə ayrıca statistika yoxdur — məhz ona görə ki, uçot və yoxlama sistemi yoxdur. Avropa qiymətləndirmələri miqyas barədə təsəvvür yaradır.</aside>
+</section>
+
+<section id="proposal" lang="az">
+<div class="head">
+<p class="eyebrow">TƏKLİF</p>
+<h2>VIN üzrə yoxlama — bir neçə saniyəyə</h2>
+</div>
+<div class="two">
+<div class="col">
+<div class="steps">
+<div class="step">
+<p class="num">1</p>
+<p class="steptext">Vətəndaş VIN-i daxil edir və ya elanı açır</p>
+</div>
+<div class="step">
+<p class="num">2</p>
+<p class="steptext">VAM qorunan API ilə sorğu göndərir</p>
+</div>
+<div class="step">
+<p class="num">3</p>
+<p class="steptext">Ekranda faktlar görünür: qəza olubmu, yürüş necə dəyişib</p>
+</div>
+</div>
+</div>
+<div class="report">
+<h3>Avtomobil üzrə hesabat (nümunə)</h3>
+<p class="rlabel">QƏZA</p>
+<p class="rvalue">1 qeydə alınıb — mart 2023</p>
+<hr class="rule">
+<p class="rlabel">YÜRÜŞ</p>
+<p class="rline">2021 — 84 000 km</p>
+<p class="rline">2023 — 121 000 km</p>
+<p class="rline">2025 — 96 000 km</p>
+<p class="alert">Uyğunsuzluq: yürüş azalıb</p>
+<p class="tiny">Nümunə əyanilik üçündür, real məlumat deyil.</p>
+</div>
+</div>
+<p class="foot">VAM · Avtomobilin tarixçəsinin yoxlanması</p>
+<p class="pg"></p>
+<aside>Hesabat yalnız rəsmi mənbədən gələn faktları göstərir. Qiymət və alış barədə qərarı vətəndaş özü verir.</aside>
+</section>
+
+<section id="data" lang="az">
+<div class="head">
+<p class="eyebrow">MƏLUMATIN TƏRKİBİ</p>
+<h2>Minimum məlumat istəyirik — şəxsi heç nə</h2>
+</div>
+<div class="two">
+<div class="tablewrap">
+<table>
+<tr><th style="width:50%;text-align:left">Məlumat</th><th style="text-align:left">Nə üçün</th></tr>
+<tr><td><b>Qeydə alınmış qəza faktı və tarixi</b></td><td>Alıcı avtomobilin qəzada olduğunu bilir</td></tr>
+<tr><td><b>Zədələrin ümumi xarakteri, işin təfərrüatı olmadan</b></td><td>Ciddiliyini anlamaq: kuzov, təhlükəsizlik yastıqları</td></tr>
+<tr><td><b>Odometrin göstəricisi və qeyd edildiyi tarix</b></td><td>Yürüşün azalıb-azalmadığını görmək</td></tr>
+</table>
+</div>
+<div class="side">
+<h3>İstəmirik</h3>
+<ul class="sidelist">
+<li>sahiblərin adı və məlumatları</li>
+<li>qəza iştirakçıları barədə məlumat</li>
+<li>sənəd nömrələri</li>
+<li>ünvan və telefonlar</li>
+</ul>
+</div>
+</div>
+<p class="note">Məlumatın tərkibini və cavabın formatını təşkilat müəyyən edir — biz onun standartlarına uyğunlaşırıq.</p>
+<p class="foot">VAM · Avtomobilin tarixçəsinin yoxlanması</p>
+<p class="pg"></p>
+<aside>Məlumatın tərkibini təşkilatın tələbi ilə azaltmağa və ya dəqiqləşdirməyə hazırıq.</aside>
+</section>
+
+<section id="flow" class="tint" lang="az">
+<div class="head">
+<p class="eyebrow">NECƏ İŞLƏYİR</p>
+<h2>Bir sorğu — şəxsi məlumatsız bir cavab</h2>
+</div>
+<div class="flow">
+<div class="fcard">
+<p class="num">1</p>
+<h3>Vətəndaş</h3>
+<p class="ftext">vam.az saytında və ya tətbiqdə VIN-i daxil edir</p>
+</div>
+<svg class="arr" viewBox="0 0 52 26" aria-hidden="true"><path d="M0 9h32V0l20 13-20 13v-9H0z" fill="#B9C2EE"/></svg>
+<div class="fcard">
+<p class="num">2</p>
+<h3>VAM</h3>
+<p class="ftext">sorğu göndərir: yalnız VIN</p>
+</div>
+<svg class="arr" viewBox="0 0 52 26" aria-hidden="true"><path d="M0 9h32V0l20 13-20 13v-9H0z" fill="#B9C2EE"/></svg>
+<div class="fcard">
+<p class="num">3</p>
+<h3>Təşkilat</h3>
+<p class="ftext">qəza və yürüş barədə məlumatı qaytarır</p>
+</div>
+<svg class="arr" viewBox="0 0 52 26" aria-hidden="true"><path d="M0 9h32V0l20 13-20 13v-9H0z" fill="#B9C2EE"/></svg>
+<div class="fcard">
+<p class="num">4</p>
+<h3>Hesabat</h3>
+<p class="ftext">alıcı nəticəni görür, sorğu jurnalda qeyd olunur</p>
+</div>
+</div>
+<p class="note">Sorğular qorunan kanalla göndərilir. Təşkilat hər birini görür və çıxışı istənilən vaxt dayandıra bilər.</p>
+<p class="foot">VAM · Avtomobilin tarixçəsinin yoxlanması</p>
+<p class="pg"></p>
+<aside>Texniki baxımdan bu, yalnız oxumaq üçün bir qorunan sorğudur. Format və protokol — təşkilatın standartlarına uyğun.</aside>
+</section>
+
+<section id="protect" lang="az">
+<div class="head">
+<p class="eyebrow">MƏLUMATIN QORUNMASI</p>
+<h2>Məlumat təşkilatın nəzarətində qalır</h2>
+</div>
+<div class="grid2">
+<div class="item">
+<div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></div>
+<div class="itext">
+<h3>Yalnız oxuma</h3>
+<p class="idesc">VAM heç nəyi dəyişmir və bazanın surətini almır.</p>
+</div>
+</div>
+<div class="item">
+<div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 20c0-3.2 2.7-5.4 6-5.4s6 2.2 6 5.4"/><circle cx="17.2" cy="9.4" r="2.5"/><path d="M17 14.6c2.6.3 4.2 2.1 4.2 4.8"/></svg></div>
+<div class="itext">
+<h3>Şəxsi məlumat yoxdur</h3>
+<p class="idesc">Cavabda sahiblər və qəza iştirakçıları göstərilmir.</p>
+</div>
+</div>
+<div class="item">
+<div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></div>
+<div class="itext">
+<h3>Hər sorğunun jurnalı</h3>
+<p class="idesc">Kim, nə vaxt, hansı VIN üzrə — təşkilat üçün açıqdır.</p>
+</div>
+</div>
+<div class="item">
+<div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15.5" r="4.5"/><path d="m11.3 12.2 8.2-8.2"/><path d="m16 7.5 2.6 2.6"/><path d="m18.6 4.9 2 2"/></svg></div>
+<div class="itext">
+<h3>Limitlər və çıxışın ləğvi</h3>
+<p class="idesc">Sorğuların həcmini təşkilat müəyyən edir və çıxışı istənilən vaxt dayandıra bilər.</p>
+</div>
+</div>
+</div>
+<p class="note">Saziş imzalamağa, təhlükəsizlik yoxlamasından keçməyə və dövlət məlumat mübadiləsi sistemi vasitəsilə işləməyə hazırıq.</p>
+<p class="foot">VAM · Avtomobilin tarixçəsinin yoxlanması</p>
+<p class="pg"></p>
+<aside>Fərdi məlumatlar haqqında qanunvericiliyin və təşkilatın daxili qaydalarının tələblərini yerinə yetirməyə hazırıq.</aside>
+</section>
+
+<section id="benefits" class="tint" lang="az">
+<div class="head">
+<p class="eyebrow">FAYDA</p>
+<h2>Ölkə nə qazanır</h2>
+</div>
+<div class="cards">
+<div class="card">
+<div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 20c0-3.2 2.7-5.4 6-5.4s6 2.2 6 5.4"/><circle cx="17.2" cy="9.4" r="2.5"/><path d="M17 14.6c2.6.3 4.2 2.1 4.2 4.8"/></svg></div>
+<h3>Vətəndaşlar</h3>
+<ul class="blist">
+<li>Ədalətli qiymət: yürüş və qəzalar sövdələşmədən əvvəl görünür</li>
+<li>Alışdan sonra mübahisə və şikayətlər azalır</li>
+</ul>
+</div>
+<div class="card">
+<div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8 7.5 9.5 4.4-1.5 7.5-4.9 7.5-9.5V6L12 3z"/><path d="m8.8 12 2.3 2.3 4.2-4.4"/></svg></div>
+<h3>Dövlət</h3>
+<ul class="blist">
+<li>Yol təhlükəsizliyi: ağır qəzaları gizlətmək olmur</li>
+<li>Toplanmış məlumat vətəndaşa xidmət edir — büdcə xərci olmadan</li>
+<li>Xidmətlərin rəqəmsallaşmasında növbəti addım</li>
+</ul>
+</div>
+<div class="card">
+<div class="ic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16"/><path d="M8.5 16v-4"/><path d="M12.5 16V8"/><path d="M16.5 16v-6"/></svg></div>
+<h3>Sığorta, bank, lizinq</h3>
+<ul class="blist">
+<li>Avtomobili və riskləri daha dəqiq qiymətləndirir</li>
+<li>Vicdanlı satıcılar üstünlük qazanır</li>
+</ul>
+</div>
+</div>
+<p class="foot">VAM · Avtomobilin tarixçəsinin yoxlanması</p>
+<p class="pg"></p>
+<aside>Əsas arqument: dövlət bu məlumatı artıq toplayıb. API ilə çıxış onu hər bir alıcı üçün faydaya çevirir.</aside>
+</section>
+
+<section id="world" lang="az">
+<div class="head">
+<p class="eyebrow">BEYNƏLXALQ TƏCRÜBƏ</p>
+<h2>Belə yoxlamalar artıq işləyir</h2>
+</div>
+<div class="cards">
+<div class="card">
+<h3>Belçika · Car-Pass</h3>
+<p class="ctext">2004-cü il qanunu, 2006-cı ildən yürüş sertifikatı. Sistemdən əvvəl ildə 60–100 min avtomobilin yürüşü geri çəkilirdi; bir neçə il sonra — 2 mindən az hal.</p>
+</div>
+<div class="card">
+<h3>Böyük Britaniya · DVSA</h3>
+<p class="ctext">Texniki baxış tarixçəsinin dövlət API-si: hər baxışda odometrin göstəricisi. Çıxış təşkilatlara müraciət əsasında verilir.</p>
+</div>
+<div class="card">
+<h3>Qazaxıstan · Kolesa.kz</h3>
+<p class="ctext">Elan platforması «Avtomobilin tarixçəsi»ni göstərir: Qazaxıstan DİN-in və digər qurumların bazalarından qəza faktları və başqa məlumatlar.</p>
+</div>
+</div>
+<p class="src">Mənbələr: car-pass.be; DVSA MOT history API sənədləri; kolesa.kz.</p>
+<p class="foot">VAM · Avtomobilin tarixçəsinin yoxlanması</p>
+<p class="pg"></p>
+<aside>Qazaxıstan nümunəsi təklifimizə ən yaxın olanıdır: özəl elan platforması vətəndaşlara dövlət bazalarından məlumat göstərir.</aside>
+</section>
+
+<section id="vam" class="tint" lang="az">
+<div class="head">
+<p class="eyebrow">HAQQIMIZDA</p>
+<h2>VAM — avtomobil elanları platforması</h2>
+</div>
+<div class="cards">
+<div class="tile">
+<p class="big">≈1 000</p>
+<p class="cap">aktiv elan</p>
+</div>
+<div class="tile">
+<p class="big">20 000</p>
+<p class="cap">istifadəçi hər ay tətbiqi yükləyir</p>
+</div>
+<div class="tile">
+<p class="mid">iOS və Android</p>
+<p class="cap">App Store və Google Play-də tətbiq</p>
+</div>
+</div>
+<p class="note">Artıq bu gün elandakı avtomobili süni intellekt fotolar əsasında yoxlayır, VIN-in düzgünlüyü də yoxlanılır. Əsas çatışmayan — qəza və yürüş barədə rəsmi məlumatdır.</p>
+<p class="src">VAM-ın məlumatı, dekabr 2026.</p>
+<p class="foot">VAM · Avtomobilin tarixçəsinin yoxlanması</p>
+<p class="pg"></p>
+<aside>Platforma — vam.az saytı, iPhone və Android üçün tətbiqlərdir.</aside>
+</section>
+
+<section id="next" class="dark" lang="az">
+<div class="head">
+<p class="eyebrow">NÖVBƏTİ ADDIMLAR</p>
+<h2>Pilot layihə ilə başlamağı təklif edirik</h2>
+</div>
+<div class="flow">
+<div class="fcard">
+<p class="num">1</p>
+<h3>Görüş</h3>
+<p class="ftext">məlumatın tərkibini və çıxış qaydasını razılaşdırırıq</p>
+</div>
+<div class="fcard">
+<p class="num">2</p>
+<h3>Saziş</h3>
+<p class="ftext">şərtlər, məlumatın qorunması, sınaq çıxışı</p>
+</div>
+<div class="fcard">
+<p class="num">3</p>
+<h3>Pilot — 1 ay</h3>
+<p class="ftext">məhdud sayda sorğu, birgə qiymətləndirmə</p>
+</div>
+<div class="fcard">
+<p class="num">4</p>
+<h3>İstifadəyə verilmə</h3>
+<p class="ftext">yoxlama bütün vətəndaşlar üçün əlçatan olur</p>
+</div>
+</div>
+<p class="contact">Lyapin Aleksey Sergeyeviç, VAM-ın direktoru · vam.az</p>
+<p class="foot">VAM · Avtomobilin tarixçəsinin yoxlanması</p>
+<p class="pg"></p>
+<aside>Əlaqələndirici şəxsin və görüş vaxtının təyin edilməsini xahiş edirik. Pilotun bütün şərtlərini müzakirə etməyə hazırıq.</aside>
+</section>
+
+</main>
+<nav id="bar" aria-label="Avtomobilin tarixçəsinin yoxlanması: qəza və yürüş">
+<button id="prev" type="button" aria-label="Geri" title="Geri">&#8249;</button>
+<span id="count" aria-live="polite"></span>
+<button id="next" type="button" aria-label="İrəli" title="İrəli">&#8250;</button>
+<button id="full" type="button" aria-label="Tam ekran" title="Tam ekran">&#10530;</button>
+<a href="ru/" title="На русском" hreflang="ru">RU</a>
+</nav>
+<script>
+
+(function () {
+  var stage = document.getElementById('stage');
+  var slides = Array.prototype.slice.call(stage.querySelectorAll('section'));
+  var count = document.getElementById('count');
+  var i = 0;
+  slides.forEach(function (s, n) { var p = s.querySelector('.pg'); if (p) p.textContent = String(n + 1); });
+  function fit() {
+    var barH = 68;
+    var k = Math.min(window.innerWidth / 1920, (window.innerHeight - barH) / 1080);
+    stage.style.transform = 'translate(' + (-960 * k) + 'px,' + (-540 * k - barH / 2) + 'px) scale(' + k + ')';
+  }
+  function show(n, push) {
+    i = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach(function (s, k) { s.classList.toggle('on', k === i); });
+    count.textContent = (i + 1) + ' / ' + slides.length;
+    if (push !== false) history.replaceState(null, '', '#' + (i + 1));
+  }
+  function fromHash() { var n = parseInt(location.hash.slice(1), 10); return isNaN(n) ? 0 : n - 1; }
+  document.getElementById('prev').addEventListener('click', function () { show(i - 1); });
+  document.getElementById('next').addEventListener('click', function () { show(i + 1); });
+  document.getElementById('full').addEventListener('click', function () {
+    if (document.fullscreenElement) document.exitFullscreen(); else if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); show(i + 1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); show(i - 1); }
+    else if (e.key === 'Home') show(0); else if (e.key === 'End') show(slides.length - 1);
+  });
+  var x0 = null;
+  stage.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  stage.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); }, { passive: true });
+  stage.addEventListener('click', function (e) { var r = stage.getBoundingClientRect(); show(i + ((e.clientX - r.left) / r.width > 0.5 ? 1 : -1)); });
+  window.addEventListener('resize', fit);
+  window.addEventListener('hashchange', function () { show(fromHash(), false); });
+  fit(); show(fromHash(), false);
+})();
+
+</script>
+</body>
+</html>
