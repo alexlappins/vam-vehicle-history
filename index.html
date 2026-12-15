@@ -104,7 +104,7 @@ tr:first-child th { border-top: none; color: #6B7494; font-weight: 700; }
 #bar button, #bar a { all: unset; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; min-width: 40px; height: 40px; padding: 0 12px; border-radius: 12px; background: rgba(255,255,255,.10); color: #EEF1FA; box-sizing: border-box; }
 #bar button:hover, #bar a:hover { background: rgba(255,255,255,.2); }
 #bar button:focus-visible, #bar a:focus-visible { outline: 2px solid #9FB0FF; outline-offset: 2px; }
-#count { min-width: 64px; text-align: center; }
+#navCount { min-width: 64px; text-align: center; }
 @media print {
   @page { size: 1920px 1080px; margin: 0; }
   html, body { overflow: visible; height: auto; background: #fff; }
@@ -453,10 +453,10 @@ tr:first-child th { border-top: none; color: #6B7494; font-weight: 700; }
 
 </main>
 <nav id="bar" aria-label="Avtomobilin tarixçəsinin yoxlanması: qəza və yürüş">
-<button id="prev" type="button" aria-label="Geri" title="Geri">&#8249;</button>
-<span id="count" aria-live="polite"></span>
-<button id="next" type="button" aria-label="İrəli" title="İrəli">&#8250;</button>
-<button id="full" type="button" aria-label="Tam ekran" title="Tam ekran">&#10530;</button>
+<button id="navPrev" type="button" aria-label="Geri" title="Geri">&#8249;</button>
+<span id="navCount" aria-live="polite"></span>
+<button id="navNext" type="button" aria-label="İrəli" title="İrəli">&#8250;</button>
+<button id="navFull" type="button" aria-label="Tam ekran" title="Tam ekran">&#10530;</button>
 <a href="ru/" title="На русском" hreflang="ru">RU</a>
 </nav>
 <script>
@@ -464,7 +464,7 @@ tr:first-child th { border-top: none; color: #6B7494; font-weight: 700; }
 (function () {
   var stage = document.getElementById('stage');
   var slides = Array.prototype.slice.call(stage.querySelectorAll('section'));
-  var count = document.getElementById('count');
+  var count = document.getElementById('navCount');
   var i = 0;
   slides.forEach(function (s, n) { var p = s.querySelector('.pg'); if (p) p.textContent = String(n + 1); });
   function fit() {
@@ -479,12 +479,14 @@ tr:first-child th { border-top: none; color: #6B7494; font-weight: 700; }
     if (push !== false) history.replaceState(null, '', '#' + (i + 1));
   }
   function fromHash() { var n = parseInt(location.hash.slice(1), 10); return isNaN(n) ? 0 : n - 1; }
-  document.getElementById('prev').addEventListener('click', function () { show(i - 1); });
-  document.getElementById('next').addEventListener('click', function () { show(i + 1); });
-  document.getElementById('full').addEventListener('click', function () {
+  document.getElementById('navPrev').addEventListener('click', function () { show(i - 1); });
+  document.getElementById('navNext').addEventListener('click', function () { show(i + 1); });
+  document.getElementById('navFull').addEventListener('click', function () {
     if (document.fullscreenElement) document.exitFullscreen(); else if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen();
   });
   document.addEventListener('keydown', function (e) {
+    var onControl = e.target && e.target.closest && e.target.closest('#bar');
+    if (onControl && (e.key === ' ' || e.key === 'Enter')) return;
     if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); show(i + 1); }
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); show(i - 1); }
     else if (e.key === 'Home') show(0); else if (e.key === 'End') show(slides.length - 1);
@@ -493,6 +495,14 @@ tr:first-child th { border-top: none; color: #6B7494; font-weight: 700; }
   stage.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
   stage.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); }, { passive: true });
   stage.addEventListener('click', function (e) { var r = stage.getBoundingClientRect(); show(i + ((e.clientX - r.left) / r.width > 0.5 ? 1 : -1)); });
+  var wheelLock = 0;
+  window.addEventListener('wheel', function (e) {
+    var d = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+    var now = Date.now();
+    if (Math.abs(d) < 12 || now < wheelLock) return;
+    wheelLock = now + 650;
+    show(i + (d > 0 ? 1 : -1));
+  }, { passive: true });
   window.addEventListener('resize', fit);
   window.addEventListener('hashchange', function () { show(fromHash(), false); });
   fit(); show(fromHash(), false);
